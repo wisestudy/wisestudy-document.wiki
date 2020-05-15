@@ -3,10 +3,9 @@
 
 ## Table of Contents
 
-1. **Service documents**
-2. **Working process, rules**
-2. **How to solve issue documents**
-3. **Weekly log**
-4. **Conversation log**
-
-https://github.com/wisestudy/wisestudy-document/wiki/Commit-Rule
+- **Service documents**
+- **Working process, rules**
+  - [Commit Rule](/wisestudy/wisestudy-document/wiki/Commit-Rule)
+- **How to solve issue documents**
+- **Weekly log**
+- **Conversation log**
