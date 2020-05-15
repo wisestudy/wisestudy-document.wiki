@@ -1,1 +1,1 @@
-[Go home](/wiki)
+[Go home](/wisestudy/wisestudy-document/wiki)
