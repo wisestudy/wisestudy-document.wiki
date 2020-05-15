@@ -1,5 +1,3 @@
-[Home](/wisestudy/wisestudy-document/wiki)
-
----
+# [Home](/wisestudy/wisestudy-document/wiki)
 
 - Service documents
