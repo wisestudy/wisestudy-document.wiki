@@ -5,7 +5,7 @@
 
 - **Service documents**
 - **Working process, rules**
-  - [Commit Rule](/wisestudy/wisestudy-document/wiki/Commit-Rule)
+  - [Developmen Process](/wisestudy/wisestudy-document/wiki/Development-Process)
 - **How to solve issue documents**
 - **Weekly log**
 - **Conversation log**
